@@ -29,7 +29,7 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 - Navegación principal en el header
 
 **Captura:**
-![Dashboard](./img/dashboard.png)
+![User Dashboard](./img/user.png)
 
 ---
 
@@ -43,11 +43,11 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 - Grid responsivo
 
 **Captura:**
-![Exercises](./img/exercises.png)
+![Exercises](./img/ejercicios.png)
 
 ---
 
-## 4. Workout of the Day Page
+## 4. Workout of the Day (Rutina)
 **Propósito:** Mostrar y completar el entrenamiento diario asignado.
 
 **Componentes principales:**
@@ -57,11 +57,11 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 - Botón "Completar Entrenamiento"
 
 **Captura:**
-![Workout](./img/workout.png)
+![Rutina](./img/Rutina.png)
 
 ---
 
-## 5. Statistics Page
+## 5. Statistics Page (Estadística General)
 **Propósito:** Visualizar el progreso y estadísticas personales.
 
 **Componentes principales:**
@@ -71,11 +71,24 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 - Selector de rango de fechas
 
 **Captura:**
-![Statistics](./img/statistics.png)
+![Estadísticas Generales](./img/estadisticaGeneral.png)
 
 ---
 
-## 6. Healthy Recipes Page
+## 6. Statistics por Rutina
+**Propósito:** Ver estadísticas específicas por rutina de ejercicios.
+
+**Componentes principales:**
+- Gráficos específicos de cada rutina
+- Métricas de rendimiento
+- Comparativas de progreso
+
+**Captura:**
+![Estadísticas por Rutina](./img/estadisticaPorRutina.png)
+
+---
+
+## 7. Healthy Recipes Page
 **Propósito:** Explorar recetas saludables filtradas por valores nutricionales.
 
 **Componentes principales:**
@@ -85,11 +98,11 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 - Tiempo de preparación
 
 **Captura:**
-![Recipes](./img/recipes.png)
+![Recetas](./img/Recetas.png)
 
 ---
 
-## 7. Admin Dashboard
+## 8. Admin Dashboard
 **Propósito:** Gestionar usuarios y contenido del sistema (solo administradores).
 
 **Componentes principales:**
@@ -99,22 +112,7 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 - Gestión de ejercicios (CRUD)
 
 **Captura:**
-![Admin](./img/admin.png)
-
----
-
-## 8. User Profile Page
-**Propósito:** Ver y editar la información personal del usuario.
-
-**Componentes principales:**
-- Foto de perfil
-- Formulario con datos personales (nombre, email, teléfono)
-- Métricas físicas (peso, altura, IMC)
-- Objetivos fitness
-- Botones "Editar Perfil" y "Cerrar Sesión"
-
-**Captura:**
-![Profile](./img/profile.png)
+![Administrador](./img/administrador.png)
 
 ---
 
