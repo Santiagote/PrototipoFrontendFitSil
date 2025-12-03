@@ -5,7 +5,7 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 
 ---
 
-## 1. Login Page
+## 1. Inicio de Sesión (Login)
 **Propósito:** Permitir que los usuarios inicien sesión en el sistema.
 
 **Componentes principales:**
@@ -19,7 +19,7 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 
 ---
 
-## 2. User Dashboard
+## 2. Panel de Usuario
 **Propósito:** Mostrar un resumen de la actividad del usuario y accesos rápidos.
 
 **Componentes principales:**
@@ -29,11 +29,11 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 - Navegación principal en el header
 
 **Captura:**
-![User Dashboard](./img/user.png)
+![Usuario](./img/user.png)
 
 ---
 
-## 3. Exercises Page
+## 3. Biblioteca de Ejercicios
 **Propósito:** Mostrar la biblioteca completa de ejercicios disponibles.
 
 **Componentes principales:**
@@ -43,11 +43,11 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 - Grid responsivo
 
 **Captura:**
-![Exercises](./img/ejercicios.png)
+![Ejercicios](./img/ejercicios.png)
 
 ---
 
-## 4. Workout of the Day (Rutina)
+## 4. Rutina del Día
 **Propósito:** Mostrar y completar el entrenamiento diario asignado.
 
 **Componentes principales:**
@@ -61,8 +61,8 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 
 ---
 
-## 5. Statistics Page (Estadística General)
-**Propósito:** Visualizar el progreso y estadísticas personales.
+## 5. Estadísticas Generales
+**Propósito:** Visualizar el progreso y estadísticas personales globales.
 
 **Componentes principales:**
 - Tarjetas de métricas resumen
@@ -75,12 +75,12 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 
 ---
 
-## 6. Statistics por Rutina
-**Propósito:** Ver estadísticas específicas por rutina de ejercicios.
+## 6. Estadísticas por Rutina
+**Propósito:** Ver estadísticas específicas de cada rutina de ejercicios.
 
 **Componentes principales:**
 - Gráficos específicos de cada rutina
-- Métricas de rendimiento
+- Métricas de rendimiento por rutina
 - Comparativas de progreso
 
 **Captura:**
@@ -88,7 +88,7 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 
 ---
 
-## 7. Healthy Recipes Page
+## 7. Recetas Saludables
 **Propósito:** Explorar recetas saludables filtradas por valores nutricionales.
 
 **Componentes principales:**
@@ -102,7 +102,7 @@ Este prototipo cubre el flujo completo de un usuario en la aplicación FitSIL, d
 
 ---
 
-## 8. Admin Dashboard
+## 8. Panel de Administrador
 **Propósito:** Gestionar usuarios y contenido del sistema (solo administradores).
 
 **Componentes principales:**
