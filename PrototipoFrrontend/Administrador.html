@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2463eb",
+              "background-light": "#f6f6f8",
+              "background-dark": "#111621",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full">
+<!-- Sidebar Navigation (Hidden on mobile, can be toggled) -->
+<!-- For this static design, we'll assume it's hidden behind the hamburger menu -->
+<!-- NavigationDrawer (This component is designed to be an overlay) -->
+<!-- <div class="absolute left-0 top-0 z-50 h-full w-full bg-black/50 hidden">
+            <div class="flex h-full w-10/12 max-w-xs flex-col gap-4 bg-[#0f172a] p-4 font-display">
+                <div class="flex items-center gap-2 p-2 mb-4">
+                     <span class="material-symbols-outlined text-primary text-3xl">fitness_center</span>
+                     <p class="text-white text-xl font-bold">FitSIL</p>
+                </div>
+                <ul class="flex flex-col gap-2">
+                    <li class="flex h-12 items-center gap-4 rounded-lg px-4 bg-primary/20 text-primary">
+                        <span class="material-symbols-outlined">dashboard</span>
+                        <p class="text-base font-bold leading-tight truncate">Dashboard</p>
+                    </li>
+                    <li class="flex h-12 items-center gap-4 rounded-lg px-4 text-slate-300 hover:bg-slate-700">
+                        <span class="material-symbols-outlined">group</span>
+                        <p class="text-base font-bold leading-tight truncate">Usuarios</p>
+                    </li>
+                    <li class="flex h-12 items-center gap-4 rounded-lg px-4 text-slate-300 hover:bg-slate-700">
+                        <span class="material-symbols-outlined">fitness_center</span>
+                        <p class="text-base font-bold leading-tight truncate">Ejercicios</p>
+                    </li>
+                    <li class="flex h-12 items-center gap-4 rounded-lg px-4 text-slate-300 hover:bg-slate-700">
+                        <span class="material-symbols-outlined">settings</span>
+                        <p class="text-base font-bold leading-tight truncate">Configuración</p>
+                    </li>
+                </ul>
+            </div>
+        </div> -->
+<!-- Main Content -->
+<main class="w-full flex-1 flex flex-col">
+<!-- TopAppBar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-slate-200/10">
+<button class="text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+<h1 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Admin Dashboard</h1>
+<div class="size-10"></div> <!-- Spacer -->
+</header>
+<div class="flex flex-col p-4 space-y-6">
+<!-- Stats -->
+<section class="flex flex-col sm:flex-row gap-4">
+<div class="flex flex-1 flex-col gap-2 rounded-xl p-6 bg-slate-900/70 border border-slate-200/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">group</span>
+<p class="text-slate-300 text-base font-medium leading-normal">Total usuarios</p>
+</div>
+<p class="text-white tracking-light text-3xl font-bold leading-tight mt-1">1,482</p>
+</div>
+<div class="flex flex-1 flex-col gap-2 rounded-xl p-6 bg-slate-900/70 border border-slate-200/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">monitor_weight</span>
+<p class="text-slate-300 text-base font-medium leading-normal">Promedio peso</p>
+</div>
+<p class="text-white tracking-light text-3xl font-bold leading-tight mt-1">75.3 kg</p>
+</div>
+</section>
+<section>
+<div class="flex flex-1 flex-col gap-2 rounded-xl p-6 bg-slate-900/70 border border-slate-200/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">height</span>
+<p class="text-slate-300 text-base font-medium leading-normal">Promedio altura</p>
+</div>
+<p class="text-white tracking-light text-3xl font-bold leading-tight mt-1">178 cm</p>
+</div>
+</section>
+<!-- User Management Section -->
+<section>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-3 pt-2">Gestión de Usuarios</h2>
+<div class="rounded-xl bg-slate-800/80 border border-slate-200/10 overflow-hidden">
+<div class="flex flex-col">
+<!-- User Item 1 -->
+<div class="flex items-center gap-4 px-4 py-3 min-h-[72px] justify-between border-b border-slate-700 hover:bg-slate-700/50 transition-colors">
+<div class="flex items-center gap-4 overflow-hidden">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 shrink-0" data-alt="User avatar for Ana Garcia" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBYVtX2WFpnwErUBCbSg_8Ac1IrRPixmbgh3Tl53fNemxtDrA4m13IxNaZ29HTjfT35uuZv9G779E1S4cOZa2P6sGrvvseh1Y5nV_zzm8zljg-ycToClbmxQoyp4tBedw6QbupxdnkKyfE14_TquMqDgbj5wpJjiHaDa45MtnwSpObvuIjr-AB6W4sr6BpXeCKXCN2Rr2iuesndWll54TX5x4PaGYBA0hWdjqQmgaf0n5HEyfbCPEqGGpwYznh3v9w7p5roqjMEm9rN");'></div>
+<div class="flex flex-col justify-center overflow-hidden">
+<p class="text-white text-base font-medium leading-normal truncate">Ana García</p>
+<p class="text-slate-400 text-sm font-normal leading-normal truncate">ana.garcia@email.com</p>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-2">
+<button class="text-blue-400 text-xs font-bold leading-normal px-3 py-1.5 rounded-md bg-blue-600/20 hover:bg-blue-600/30">ROL</button>
+<button class="text-red-400 text-xs font-bold leading-normal px-2.5 py-1.5 rounded-md bg-red-600/20 hover:bg-red-600/30">
+<span class="material-symbols-outlined !text-base">delete</span>
+</button>
+</div>
+</div>
+<!-- User Item 2 -->
+<div class="flex items-center gap-4 px-4 py-3 min-h-[72px] justify-between border-b border-slate-700 hover:bg-slate-700/50 transition-colors">
+<div class="flex items-center gap-4 overflow-hidden">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 shrink-0" data-alt="User avatar for Carlos Sanchez" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2IP34VrlBim8avFu9km1iakYnUSduEA3wwm6oaa8excVwjW2sTGMSOkP9TeH2xseMLs2m4BvPIWW2AlEyWoynWdJHx2h2BI4rE4hnzkOn3vmAhF9xYIjLnBFvWDDuTGSEP6ZsQhqI0JtstFuUkhQetFI_OqjBShjERTmpe9U_dWT5gcI63uCR0opMsJbMLhCTgBggPA_l-T3NaUGeK3xEB-yUIERP-J4u_8Kcp_zQyHra8evZK-_73IkrD88X4CMCz77JnZEwsV2y");'></div>
+<div class="flex flex-col justify-center overflow-hidden">
+<p class="text-white text-base font-medium leading-normal truncate">Carlos Sánchez</p>
+<p class="text-slate-400 text-sm font-normal leading-normal truncate">carlos.sanchez@email.com</p>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-2">
+<button class="text-blue-400 text-xs font-bold leading-normal px-3 py-1.5 rounded-md bg-blue-600/20 hover:bg-blue-600/30">ROL</button>
+<button class="text-red-400 text-xs font-bold leading-normal px-2.5 py-1.5 rounded-md bg-red-600/20 hover:bg-red-600/30">
+<span class="material-symbols-outlined !text-base">delete</span>
+</button>
+</div>
+</div>
+<!-- User Item 3 -->
+<div class="flex items-center gap-4 px-4 py-3 min-h-[72px] justify-between border-b border-slate-700 hover:bg-slate-700/50 transition-colors">
+<div class="flex items-center gap-4 overflow-hidden">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 shrink-0" data-alt="User avatar for Sofia Rodriguez" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVErM28vFRblDmcTR7d62IAdGtiH99Zsb5QofeaWqZVhUP7tH52Og6rd4wpVYUftfHL6CEXIIunJWaNPuQjCvDF-0j45WmxedkdLSovtrUzBBO9QzL5fqysVvUkVpzhpoYm5iYRG1AjOo8f-SZBlByjUcRIxBP7hPi3fToH4uhv2WribamYrVLwfIEO8c3kz7ft3-Zk8dL5KqRD7W5cBs8U3SjEffByUNKJSk7XqIqVt9dZK0klgZvn4aozLiouEnEjyAnV7lYok0R");'></div>
+<div class="flex flex-col justify-center overflow-hidden">
+<p class="text-white text-base font-medium leading-normal truncate">Sofia Rodriguez</p>
+<p class="text-slate-400 text-sm font-normal leading-normal truncate">sofia.rodriguez@email.com</p>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-2">
+<button class="text-blue-400 text-xs font-bold leading-normal px-3 py-1.5 rounded-md bg-blue-600/20 hover:bg-blue-600/30">ROL</button>
+<button class="text-red-400 text-xs font-bold leading-normal px-2.5 py-1.5 rounded-md bg-red-600/20 hover:bg-red-600/30">
+<span class="material-symbols-outlined !text-base">delete</span>
+</button>
+</div>
+</div>
+<!-- User Item 4 -->
+<div class="flex items-center gap-4 px-4 py-3 min-h-[72px] justify-between hover:bg-slate-700/50 transition-colors">
+<div class="flex items-center gap-4 overflow-hidden">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 shrink-0" data-alt="User avatar for David Martinez" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAy7pU7F7bQiqaC3yHIDNxQSGelYq5Z8Jfb58yZ3RqxoS2rw50I2Q_LfUgmzvcyS-v43pJXAto7V_l07ovLugLC75YwzbT-x6Hv3lIx8qMJY7WvRbOZJdvosqqud-cCyR-zwzwlyJheLo-IFPUWcIpVOeoDPRLNcRpvcH_GMT6Xp86Szu8P25lcNTKFNX4SuzEv4T2-SJcVkO7LczuG2pJuqeyvtzHBYaalFdU2ltkKOyXkXwPsgyJsyZ059q84BkLF0ZVxrsmY_mr3");'></div>
+<div class="flex flex-col justify-center overflow-hidden">
+<p class="text-white text-base font-medium leading-normal truncate">David Martinez</p>
+<p class="text-slate-400 text-sm font-normal leading-normal truncate">david.martinez@email.com</p>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-2">
+<button class="text-blue-400 text-xs font-bold leading-normal px-3 py-1.5 rounded-md bg-blue-600/20 hover:bg-blue-600/30">ROL</button>
+<button class="text-red-400 text-xs font-bold leading-normal px-2.5 py-1.5 rounded-md bg-red-600/20 hover:bg-red-600/30">
+<span class="material-symbols-outlined !text-base">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Exercise Management Section -->
+<section>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-3 pt-2">Gestionar Ejercicios</h2>
+<button class="flex w-full items-center justify-center gap-2 rounded-lg bg-primary py-4 text-base font-bold text-white shadow-lg shadow-primary/30 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">add_circle</span>
+                        Agregar Ejercicio
+                    </button>
+</section>
+</div>
+</main>
+</div>
+</body></html>

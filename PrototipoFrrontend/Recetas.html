@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Healthy Recipes Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2463eb",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "card-dark": "#181e29"
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark dark group/design-root overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-10 flex h-16 items-center justify-between bg-background-dark/80 px-4 backdrop-blur-sm">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-white/80 transition-colors hover:bg-white/10">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</button>
+<h1 class="text-xl font-bold text-white">Healthy Recipes</h1>
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-white/80 transition-colors hover:bg-white/10">
+<span class="material-symbols-outlined text-2xl">search</span>
+</button>
+</header>
+<!-- Filters -->
+<div class="flex gap-3 overflow-x-auto p-4 pt-2 [&amp;::-webkit-scrollbar]:hidden">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary px-5 text-white shadow-md shadow-primary/20">
+<p class="text-sm font-semibold leading-normal">Calories</p>
+<span class="material-symbols-outlined text-xl">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-dark px-5 text-white/80">
+<p class="text-sm font-semibold leading-normal">Protein</p>
+<span class="material-symbols-outlined text-xl">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-dark px-5 text-white/80">
+<p class="text-sm font-semibold leading-normal">Carbohydrates</p>
+<span class="material-symbols-outlined text-xl">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-dark px-5 text-white/80">
+<p class="text-sm font-semibold leading-normal">Time</p>
+<span class="material-symbols-outlined text-xl">expand_more</span>
+</button>
+</div>
+<!-- ImageGrid (Masonry Layout) -->
+<main class="grid grid-cols-2 gap-4 p-4 md:grid-cols-3 lg:grid-cols-4">
+<div class="group flex flex-col gap-3 rounded-xl bg-card-dark p-2 pb-4 transition-all hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/10">
+<div class="overflow-hidden rounded-lg">
+<div class="h-auto w-full aspect-[3/2] bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" data-alt="A vibrant bowl of spicy chicken and quinoa with fresh greens." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCGSNg5r21sWCahGNKd9IL53a5DZCxT8ebzQ0OZKl4wW1cVU5FmpmjyKnaHxkJvYVxbZwW19V4LruYz9WR6vHMZJu-VB3EzRHOY6lA2Cc8uqcbnZquPmFLBlf2w4hrO60HbDKc1om8i3yFcMzrUKX64HWVOLp4LEkD3fJqhY9_E6JCnb8raD4yYNfLH_4LiRR2kwEtZReM0NUDef9RiSJAlN2QvNeVkok_RUrLbQtmdPgKlBIhkl-LUjQkDRWgm6hqMczLoG54Up6TT");'></div>
+</div>
+<div class="px-2">
+<h3 class="text-base font-bold leading-tight text-white">Spicy Chicken &amp; Quinoa Bowl</h3>
+<div class="mt-2 flex flex-wrap gap-2 text-xs">
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">local_fire_department</span>450 kcal</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">lunch_dining</span>35g protein</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">bakery_dining</span>40g carbs</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">timer</span>25 min</div>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-3 rounded-xl bg-card-dark p-2 pb-4 transition-all hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/10">
+<div class="overflow-hidden rounded-lg">
+<div class="h-auto w-full aspect-[3/2] bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" data-alt="Perfectly grilled salmon fillet with green asparagus spears." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA1YAzhFZ_G68_OTVf6FwGEMWWWfY9cxeXwUSOtMuSHBRrgJGl3v_Iu5UPg8m5bhSTf4FlWeddsocFzfo6f0cMs9kjscKcp5xWukbibNxeJVx_tU6o6AuhKKJQq2_9AxSH6RoeGZs62q5YPajE5O8eOKotqUq3WWFoPtICiKxCPMKb0L8hqPpoDS1UoGNyoPL32mdsOe80gZ3bzADH8CEA2BTRvf3PMkjZ9PvpyR0bWRmFPibQFsEilm-fvarpeZ655VPD87qUS60HX");'></div>
+</div>
+<div class="px-2">
+<h3 class="text-base font-bold leading-tight text-white">Grilled Salmon &amp; Asparagus</h3>
+<div class="mt-2 flex flex-wrap gap-2 text-xs">
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">local_fire_department</span>550 kcal</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">lunch_dining</span>45g protein</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">bakery_dining</span>10g carbs</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">timer</span>20 min</div>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-3 rounded-xl bg-card-dark p-2 pb-4 transition-all hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/10">
+<div class="overflow-hidden rounded-lg">
+<div class="h-auto w-full aspect-[3/2] bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" data-alt="Avocado toast on rustic bread, topped with a fried egg and sesame seeds." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuASCH74OwWUnFBZl2yQtLhn8fux3yqW80x93kA5YU97IP7PeE1M0bQrz1-XIScxro9xo4igu3loV8JijNeUs15SqTksO0mpF1uMJt8m3_FYgj5zLcrGvX6njRZ7A0yRBrhnd9BfmDV5ielvORavugVujw_usPdd2wHUYa_ecbXy7fohmNo0-t-_qFSLHZ7BB0hHH9nX1DlpISaJPw3d2RWeLJ_yzjDEZkPPLmdypXgq5J7RKOkDQyLBLy6tmyKdY5GgKJImKr8riMpw");'></div>
+</div>
+<div class="px-2">
+<h3 class="text-base font-bold leading-tight text-white">Avocado Toast with Egg</h3>
+<div class="mt-2 flex flex-wrap gap-2 text-xs">
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">local_fire_department</span>300 kcal</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">lunch_dining</span>15g protein</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">bakery_dining</span>25g carbs</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">timer</span>10 min</div>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-3 rounded-xl bg-card-dark p-2 pb-4 transition-all hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/10">
+<div class="overflow-hidden rounded-lg">
+<div class="h-auto w-full aspect-[3/2] bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" data-alt="A colorful Greek yogurt parfait layered with berries and granola in a glass." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBRD7TWs-vexNG_pgx0cesqm8Bv5ghm7_qfx34wigjPxe_2ji9r6jsrw6JKwdsBd17YMpRlKrN5sxVX7gqZTX1cH0CPqy0YeuGJYhCzrk_nQQxovhbkNOJeFj2ZaLUifWA4iPCK-kcRfida-3Tr9T2ehU0Js_ygtJAbrWzM4YjwoxRy5RA81flcZhD4TNwlKyyOUJzDe-qbhMvhHuwsOK-AF-NBMhK-tNaXosa3DWSWbovuEIxAOHEMVgfe1E_mTa5c_fOeQ5y70aL9");'></div>
+</div>
+<div class="px-2">
+<h3 class="text-base font-bold leading-tight text-white">Greek Yogurt Parfait</h3>
+<div class="mt-2 flex flex-wrap gap-2 text-xs">
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">local_fire_department</span>250 kcal</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">lunch_dining</span>20g protein</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">bakery_dining</span>30g carbs</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">timer</span>5 min</div>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-3 rounded-xl bg-card-dark p-2 pb-4 transition-all hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/10">
+<div class="overflow-hidden rounded-lg">
+<div class="h-auto w-full aspect-[3/2] bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" data-alt="A hearty bowl of lentil soup with fresh herbs on top." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBBbS4jEf7NTU3igfaH4pDfwkqHGUWfT50Q8mDdkEnQufTpeHQ5b6KaebkkuIk8_2A8itW1XUo3tXd6dha1_KruX6SbDaAdmYOyD4L5OYVK8kH5GwcqQAFUmHbb1RaE7rYWfFW7nXWw5thDf9idkl1zenRpJPz1yi9iIcR82rLlJ_8-dJDn_kqa4QrmTye_rss-DtpfkasPIdWvc9wjJypTAGHYEMCaXCDzOjY0MkTZb7R8QsCx699NvgU0wE7cRG6xIvFV0O-h82GK");'></div>
+</div>
+<div class="px-2">
+<h3 class="text-base font-bold leading-tight text-white">Hearty Lentil Soup</h3>
+<div class="mt-2 flex flex-wrap gap-2 text-xs">
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">local_fire_department</span>350 kcal</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">lunch_dining</span>18g protein</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">bakery_dining</span>50g carbs</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">timer</span>45 min</div>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-3 rounded-xl bg-card-dark p-2 pb-4 transition-all hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/10">
+<div class="overflow-hidden rounded-lg">
+<div class="h-auto w-full aspect-[3/2] bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" data-alt="Savory beef stir-fry with broccoli and red peppers in a wok." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOBRoF1E91MAe1kpha9iwCGfSovd-Mlxoy_2qIOKF5gBIq7dDbykuir0Vd2KByXdgnAGT_NXq6N3cRwEI3WvQ32t6AXivz6WA4EKmz3WrSS6QBw6Uqd3_CsYo0eP7h8rdxx0aAVexGj-58yNkyRnHRtleT_El-iqeRt5Px_c6fS2QgwL5xeTX43EsuNWgYZKkI0mXaZtgZxlLSIT0NMncCiCBHaPdn0tw17M5JXBwd5AgIJ8OlGV7_MozhiYnE2qxloLIagG-hCXTx");'></div>
+</div>
+<div class="px-2">
+<h3 class="text-base font-bold leading-tight text-white">Beef &amp; Broccoli Stir-fry</h3>
+<div class="mt-2 flex flex-wrap gap-2 text-xs">
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">local_fire_department</span>480 kcal</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">lunch_dining</span>40g protein</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">bakery_dining</span>35g carbs</div>
+<div class="flex items-center gap-1 rounded-full bg-primary/20 px-2 py-1 text-primary"><span class="material-symbols-outlined !text-[14px]">timer</span>30 min</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="sticky bottom-0 z-10 mt-auto flex justify-around border-t border-white/10 bg-background-dark/80 pb-3 pt-2 backdrop-blur-sm">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-white/50" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-xs font-medium">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-white/50" href="#">
+<span class="material-symbols-outlined">fitness_center</span>
+<p class="text-xs font-medium">Workouts</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<p class="text-xs font-semibold">Recipes</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-white/50" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium">Profile</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-white/50" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-xs font-medium">Settings</p>
+</a>
+</nav>
+</div>
+</body></html>

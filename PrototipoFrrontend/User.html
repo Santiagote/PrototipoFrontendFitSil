@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Profile Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2463eb",
+            "background-light": "#f6f6f8",
+            "background-dark": "#111621",
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pb-2 justify-between sticky top-0 bg-background-light dark:bg-background-dark z-10">
+<div class="text-slate-900 dark:text-white flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Perfil</h2>
+<div class="flex size-12 shrink-0 items-center"></div>
+</div>
+<!-- Profile Header -->
+<div class="flex p-4 @container mt-4">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-36 h-36 border-4 border-primary" data-alt="User profile picture of Alex Martinez" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCIVM6KPey-z2SLIC4bshV02NL55qZXLshLhDCtbIl39dk0H2fAs4x-GA6n29kfWe-caPPs22eGUc9eMoQYmktvtiBch06nZ-LS5Dz5gt_q9ZIWPfbRVygkZ6qnIjEtJr7DwgfmWrsR8Mivesf5Ecnt9B8WlfmBDzd02ryF8v7E_1wmsdiVaw3NMAFWwrbpmOUW7l-W2arSrd3Lz0qpAVfIJJJG4kEgACs5tsNrrXsoprFRlXCsdmccLbQI3MRJ4JZbyCE7JXUSIZP7");'></div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-slate-900 dark:text-white text-[28px] font-bold leading-tight tracking-[-0.015em] text-center">Alex Martinez</p>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal text-center">alex.martinez@email.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-6 p-4">
+<!-- Personal Information Section -->
+<div class="flex flex-col gap-3 rounded-xl bg-slate-200/50 dark:bg-slate-800 p-4">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Información Personal</h3>
+<div class="flex flex-col divide-y divide-slate-300 dark:divide-slate-700">
+<div class="flex items-center gap-4 min-h-14 py-2">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal">Nombre</p>
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal flex-1 truncate text-right">Alex</p>
+</div>
+<div class="flex items-center gap-4 min-h-14 py-2">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal">Apellido</p>
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal flex-1 truncate text-right">Martinez</p>
+</div>
+<div class="flex items-center gap-4 min-h-14 py-2">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">phone</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal">Teléfono</p>
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal flex-1 truncate text-right">+1 234 567 890</p>
+</div>
+</div>
+</div>
+<!-- Physical Metrics Section -->
+<div class="flex flex-col gap-3 rounded-xl bg-slate-200/50 dark:bg-slate-800 p-4">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Métricas Físicas</h3>
+<div class="flex flex-col divide-y divide-slate-300 dark:divide-slate-700">
+<div class="flex items-center gap-4 min-h-14 py-2">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">scale</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal">Peso</p>
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal flex-1 truncate text-right">75 kg</p>
+</div>
+<div class="flex items-center gap-4 min-h-14 py-2">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">straighten</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal">Altura</p>
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal flex-1 truncate text-right">180 cm</p>
+</div>
+</div>
+<div class="flex items-center justify-between mt-2 pt-2">
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal">IMC Calculado</p>
+<div class="bg-primary/20 text-primary font-bold py-2 px-4 rounded-full">23.1</div>
+</div>
+</div>
+<!-- Fitness Goals Section -->
+<div class="flex flex-col gap-4 rounded-xl bg-slate-200/50 dark:bg-slate-800 p-4">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Objetivos Fitness</h3>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-2">
+<div class="flex justify-between">
+<p class="text-slate-900 dark:text-white text-base font-medium">Bajar 5kg</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm">3.5/5 kg</p>
+</div>
+<div class="w-full bg-slate-300 dark:bg-slate-700 rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 70%"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between">
+<p class="text-slate-900 dark:text-white text-base font-medium">Correr 10km</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm">4/10 km</p>
+</div>
+<div class="w-full bg-slate-300 dark:bg-slate-700 rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 40%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Settings Section -->
+<div class="flex flex-col gap-3 rounded-xl bg-slate-200/50 dark:bg-slate-800 p-4">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Configuración</h3>
+<div class="flex flex-col divide-y divide-slate-300 dark:divide-slate-700">
+<div class="flex items-center gap-4 min-h-14 py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<p class="text-slate-900 dark:text-white text-base font-normal leading-normal">Notificaciones</p>
+</div>
+<div class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" id="toggle-notifications" type="checkbox"/>
+<div class="h-6 w-11 rounded-full bg-slate-300 dark:bg-slate-600 after:absolute after:top-0.5 after:left-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full"></div>
+</div>
+</div>
+<div class="flex items-center gap-4 min-h-14 py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">privacy_tip</span>
+</div>
+<p class="text-slate-900 dark:text-white text-base font-normal leading-normal">Privacidad</p>
+</div>
+<div class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" id="toggle-privacy" type="checkbox"/>
+<div class="h-6 w-11 rounded-full bg-slate-300 dark:bg-slate-600 after:absolute after:top-0.5 after:left-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-4 mt-4 pb-8">
+<button class="flex items-center justify-center gap-2 rounded-lg bg-primary px-5 py-3.5 text-base font-semibold text-white shadow-sm">Editar Perfil</button>
+<button class="flex items-center justify-center gap-2 rounded-lg border border-red-500 px-5 py-3.5 text-base font-semibold text-red-500 shadow-sm">Cerrar Sesión</button>
+</div>
+</div>
+</div>
+</body></html>

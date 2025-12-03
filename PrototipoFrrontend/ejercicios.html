@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Exercises Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2463eb",
+              "background-light": "#f6f6f8",
+              "background-dark": "#111621",
+            },
+            fontFamily: {
+              "display": ["Lexend"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Main Content Area -->
+<main class="flex-grow pb-24">
+<!-- Top App Bar -->
+<div class="flex flex-col gap-2 p-4 pb-2">
+<div class="flex items-center h-12 justify-between">
+<p class="text-white tracking-light text-[28px] font-bold leading-tight">Exercises</p>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-white text-[28px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3 sticky top-0 bg-background-light dark:bg-background-dark z-10">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#A0A0A0] flex border-none bg-zinc-800 dark:bg-zinc-800 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-white focus:outline-0 focus:ring-0 border-none bg-zinc-800 dark:bg-zinc-800 h-full placeholder:text-[#A0A0A0] px-4 pl-2 text-base font-normal leading-normal" placeholder="Search exercises..." value=""/>
+</div>
+</label>
+</div>
+<!-- Chips Filter -->
+<div class="flex gap-2 p-4 pt-1 overflow-x-auto whitespace-nowrap scrollbar-hide">
+<div class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-primary px-4">
+<p class="text-white text-sm font-medium leading-normal">All</p>
+</div>
+<div class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-zinc-800 px-4">
+<p class="text-white text-sm font-medium leading-normal">Chest</p>
+</div>
+<div class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-zinc-800 px-4">
+<p class="text-white text-sm font-medium leading-normal">Back</p>
+</div>
+<div class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-zinc-800 px-4">
+<p class="text-white text-sm font-medium leading-normal">Legs</p>
+</div>
+<div class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-zinc-800 px-4">
+<p class="text-white text-sm font-medium leading-normal">Shoulders</p>
+</div>
+<div class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-zinc-800 px-4">
+<p class="text-white text-sm font-medium leading-normal">Arms</p>
+</div>
+<div class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-zinc-800 px-4">
+<p class="text-white text-sm font-medium leading-normal">Core</p>
+</div>
+</div>
+<!-- Image Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 px-4">
+<div class="bg-cover bg-center flex flex-col gap-2 rounded-xl justify-end p-4 aspect-[4/3] relative" data-alt="Person doing a bench press exercise" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCUWd_ii5qHzKRtr1UCmQO3gKoWo07hWW2DsfpWoOC_ZdzKo0YidKcryTydkcZzmOkruncw-q_ykguK_Wq7QNS2deefB_WC8sYtQDpJI7AmV7nHjEbwNBPAi5xIqcJbrmN1AJCyC5FD_BeiNvqgo1qQ_ohmxeNy77NHU5kB7Wnq7JqgEcXHAMuJovM-E1jeznSfjdav8-Ls0jo4gjzSb1RBM9BomDrERVozqaITZlhYUNmHewzVNYp-VAb1yUWjiBhOAEo1ewLVqGDX");'>
+<p class="text-white text-lg font-bold leading-tight">Bench Press</p>
+<div class="flex h-6 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/80 px-3 py-1 w-fit">
+<p class="text-white text-xs font-medium leading-normal">Chest</p>
+</div>
+</div>
+<div class="bg-cover bg-center flex flex-col gap-2 rounded-xl justify-end p-4 aspect-[4/3] relative" data-alt="Person performing a deadlift" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkaCw5bLAAS8rLsn8eyQBPP9x0ldlC44BJJe0FtDpZYLCfJBmi_PuQ_rK7wa1KvROl3S1tIY4uXTZXd0diD29kvSeulmdU6wj3dTAEREb7KOWLsKF_vN6a-gYyMhs1ZYUb278HrqFx-fLeDzKAu4-Uz5cDdA876v3W4CR0AD4HKWvrGHHJGlgreamd0EyisbP0Yfa895EYWWQn32v79Dt3srqmBMijhJC9-tqDtHj6cqElanVZihq_5TZqwaBo5ZNflPFJmMB9KGw3");'>
+<p class="text-white text-lg font-bold leading-tight">Deadlift</p>
+<div class="flex h-6 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/80 px-3 py-1 w-fit">
+<p class="text-white text-xs font-medium leading-normal">Back</p>
+</div>
+</div>
+<div class="bg-cover bg-center flex flex-col gap-2 rounded-xl justify-end p-4 aspect-[4/3] relative" data-alt="Person at the bottom of a squat" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAPmfWqAn1R0EBRRoVIRoiCRf991dK7w1h3BUs1uLjeEg7HoMSzjioxYrjxg8iGcHpky2HXp9MWxHk9E-Mkx3Nb_IU9MiPPq_C7uiykvTb_bO5Spsl95lF--OKf1YhKOLfNU96u1r46REOIkGFwL2d1ZCSOo_OAUnhABMgciJy2SwzZwH6mgCpWTyVwA-cuSMZidYyOZjLbjDJxBrj-tjOpRVoTtYsdQzqhQexySa1amm8kLZaBOewZpTj2u5QOViF1D3U7Fx-oKxAj");'>
+<p class="text-white text-lg font-bold leading-tight">Squat</p>
+<div class="flex h-6 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/80 px-3 py-1 w-fit">
+<p class="text-white text-xs font-medium leading-normal">Legs</p>
+</div>
+</div>
+<div class="bg-cover bg-center flex flex-col gap-2 rounded-xl justify-end p-4 aspect-[4/3] relative" data-alt="Person doing an overhead press" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBV6W6rZ2sD1aCnT4TTWcZcQZizc-SzdRbOszlEGMuFTZ8PWHgDf0dGwMOK4ThYqGllbRnplyn2zfQhzwgqx8bjdFlcGgO62dfqnmTEJNfDZFYHGgqj61kZ9mN6NVc1Ap6dDjhM-3emvoAizgN-VC5nnKOQQSVzlSkKWHZBpNHjvgvSeoeYd0BUyM9Gi06lTDuIoMyyG8O05cJ5PE_sDjLdlSlg22B4ioHJEku3UG_fWy60F4CcASskPyHSeVq0Vl_PMknA_vFB1oC6");'>
+<p class="text-white text-lg font-bold leading-tight">Overhead Press</p>
+<div class="flex h-6 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/80 px-3 py-1 w-fit">
+<p class="text-white text-xs font-medium leading-normal">Shoulders</p>
+</div>
+</div>
+<div class="bg-cover bg-center flex flex-col gap-2 rounded-xl justify-end p-4 aspect-[4/3] relative" data-alt="Person doing pull-ups" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAyBGgr0ZUYoZzcuqAWEt6vVKlliiY5JMzgMWZeK-TXQssEUDFXJOnA8pWiPBT2t-QwHa_eT9jTwRfQsPvd1SBJQc8dsKHrZrizUkHObZ9-ogyIvyhPfZ2M6CEDnWLj3xzsIAspSdsPh7s0sjpKN_UXPteo-1u4vEgHuDN9GUDfwUhJqqxEQI-PZuDKALOIr7lX96FWAXP3YQjXPMvTlro6xLHt38Kmy5oseKJndovd-WluJyNQ7RlwDMy8ZkyvMFejEWbJSsRA8ATX");'>
+<p class="text-white text-lg font-bold leading-tight">Pull Up</p>
+<div class="flex h-6 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/80 px-3 py-1 w-fit">
+<p class="text-white text-xs font-medium leading-normal">Back</p>
+</div>
+</div>
+<div class="bg-cover bg-center flex flex-col gap-2 rounded-xl justify-end p-4 aspect-[4/3] relative" data-alt="Person doing bicep curls with dumbbells" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCP9NQNtgzssF76CG61MooOMd0eWHcPhMfRUC0zc5WDsiI0t4W85ng6UJcjSO0XbCMp1oxkWkAsBxObknz3ymTnxRsXYOyURwkILQhO0VEAlYOcEqcBnewihsNHrWFN9CiJvyziuhEQZRb5LHvOpiJltVJ9C_5uT0046FpWI3J0giA0N2qvntal9W4H9AL_IBPdn4ZsJXejJQHqfYdCHaZ0qSAty8Nqd-FdHx40-rjbN_DNDDaIPgZ_BQy-zAJXlHB_F5MD5z0S1uHl");'>
+<p class="text-white text-lg font-bold leading-tight">Bicep Curl</p>
+<div class="flex h-6 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/80 px-3 py-1 w-fit">
+<p class="text-white text-xs font-medium leading-normal">Arms</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<footer class="fixed bottom-0 left-0 right-0 z-20">
+<div class="flex border-t border-zinc-800 bg-[#111621] px-4 pb-3 pt-2">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-[#A0A0A0]" href="#">
+<span class="material-symbols-outlined flex h-8 items-center justify-center">home</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-[#A0A0A0]" href="#">
+<span class="material-symbols-outlined flex h-8 items-center justify-center">fitness_center</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Workout</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined flex h-8 items-center justify-center !font-bold" style="font-variation-settings: 'FILL' 1, 'wght' 700;">view_list</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Exercises</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-[#A0A0A0]" href="#">
+<span class="material-symbols-outlined flex h-8 items-center justify-center">person</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Profile</p>
+</a>
+</div>
+</footer>
+</div>
+</body></html>
